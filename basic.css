@@ -1,0 +1,63 @@
+h1 {
+    color: indigo;
+    font-size: 40px;
+}
+button {
+    color: white;
+    background-color: black;
+    font-size: 15px;
+}
+@keyframes startup {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+.blackhole {
+    width: 500px;
+    height: 500px;
+    background-color: black;
+    border: 5px solid yellow;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.blackhole {
+    animation-name: startup;
+    animation-duration: 2s;
+}
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+h1 {
+    animation-name: bounce;
+    animation-duration: 1.5s;
+    animation-iteration-count: 3;
+}
+button:hover {
+    transform: scale(1.1);
+}
+input {
+    color: black;
+    font-size: 15px;
+}
+p {
+    color:crimson;
+    font-size: 25px;
+}
+ul{
+    border: 2px solid black;
+    width: 200px;
+    padding: 10px 30px;
+    border-radius: 10px;
+}
+li {
+    color: blue;
+    font-size: 20px;
+}
+h2 {
+    color: indigo;
+    font-size: 30px;
+
+}

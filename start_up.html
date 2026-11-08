@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vlad's Website</title>
+    <link rel="stylesheet" href="basic.css">
+    <style>
+        body {
+            background-color: rgba(0, 0, 0, 0.942);
+        }
+        .sun {
+            width: 200px;
+            height: 200px;
+            background-color: rgb(203, 148, 21);
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(650px);
+            animation-name: sun;
+            animation-delay: 2.2s;
+            animation-duration: 3s ;
+            animation-iteration-count: 1;
+        }
+        @keyframes sun {
+            0% {
+                transform: translate(650px);
+            }
+            100% {
+                transform: translate(150px);
+            }
+        }
+        .flash {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: white;
+            opacity: 0;
+            z-index: 090909;
+            pointer-events: none;
+            animation-name: flash;
+            animation-delay: 4s;
+            animation-duration: 2s;
+            animation-fill-mode: forwards;
+            animation-iteration-count: 1;
+        }
+        .blackhole {
+            width: 500px;
+            height: 500px;
+            background-color: black;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            
+        }
+        @keyframes flash {
+            0% {
+                opacity: 0;
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+            }
+        }
+        .ringfront {
+            width: 600px;
+            height: 600px;
+            rotate: 90deg;
+            border: 15px solid rgba(220, 146, 9, 0.918);
+            border-radius: 50%;
+            position: absolute;
+            z-index: 3;
+            transform: rotate(150deg);
+            top: 50%;
+            left: 50%;
+            clip-path: inset(0 0 0 20%);
+            transform: translate(-50%, 50%) rotateY(60deg);
+        }
+        .ringback {
+            clip-path: inset(0 80% 0 0);
+            width: 600px;
+            height: 600px;
+            rotate: 90deg;
+            border: 15px solid rgba(220, 146, 9, 0.918);
+            border-radius: 50%;
+            position: absolute;
+            z-index: 0;
+            transform: rotate(150deg);
+            top: 50%;
+            left: 50%;
+            clip-path: inset(0 80% 0 0);
+            transform: translate(-50%, 50%) rotateY(60deg);
+        }
+    </style>
+</head>
+<Script>
+    setTimeout(function() {
+        window.location.href = "white_flash.html";
+    }, 5000);
+</Script>
+<body>
+    <div class="scene">
+        <div class="sun">
+        </div>
+        <div class="flash">
+        </div>
+        <div class="ringfront">
+        </div>
+        <div class="ringback">
+        </div>
+        <div class="ring"></div>
+        <div class="blackhole"></div>
+    </div>
+    <script src="basics.js"></script>
+</body>
+</html> 
